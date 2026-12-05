@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+<body>
+<style>
+body {
+  background-color: #e6ffff;
+  margin: 0;
+  padding: 0;
+}
+
+h2, p {
+  margin: 10px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color:  #004d4d;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 20px 30px;
+  text-decoration: none;
+  font-family: 'times new roman',times,serif;
+}
+
+ul li a:hover {
+  background-color: #006666;
+}
+
+
+
+* {box-sizing: border-box}
+body {font-family: Verdana, sans-serif; margin:0}
+.mySlides {display: none ; overflow: hidden;
+}
+
+img {vertical-align: middle; width: 1000%; height: 300px; object-fit: cover;}
+
+/* Slideshow container */
+.slideshow-container {
+  max-width: 600px;
+  position: relative;
+  margin: auto;
+}
+
+/* Next & previous buttons */
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 16px;
+  margin-top: -22px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+/* Caption text */
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* The dots/bullets/indicators */
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+  background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+/* On smaller screens, decrease text size */
+@media only screen and (max-width: 300px) {
+  .prev, .next,.text {font-size: 11px}
+}
+
+
+img{
+  vertical-align: middle;
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+mySlides:hover img{
+  transform: scale(1.05);
+}
+
+p1{font-family:'comorant garamond',serif;
+  font-weight: 500;
+  letter-spacing: 5px;
+  text-transform: lowercase;
+  text-align: center;
+  trick:letter-spacing:8px;
+}
+
+p2{
+  font-family: 'cormorant garamond',serif;
+  font-weight: 470;
+  font-size: 52px;
+  letter-spacing: 3px;
+  text-align: center;
+}
+
+p3{font-family: 'cormorant garamond',serif;
+  font-weight: 470;
+  font-size: 30px;
+  letter-spacing: 3px;
+  text-align: center;
+}
+
+p4{font-family:'comorant garamond',serif;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: lowercase;
+  text-align: center;
+  text-align:justify;
+  text-justify: inter-word;
+  font-size: 20px;
+  line-height:1.5;
+}
+
+form.f1{
+  background-color: lightblue;
+  width: 75%;
+  align-items: center;
+  text-align: justify;
+  line-height: 1.5;
+  margin: 0 auto;
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+fieldset{
+  border: none;
+  outline: none;
+}
+
+img1{
+  width: 500px;
+  height: 400px;
+}
+
+
+</style>
+<body>
+<ul><h2>
+  <li><a href="index.html">HOME</a></li>
+  <li><a href="about.html">ABOUT</a></li>
+  <li><a href="location.html">LOCATION</a></li>
+  <li><a href="dining.html">DINING</a></li>
+  <li><a href="Gallary.html">GALLERY</a></li>
+  <li><a href="CONTACT.html">CONTACT US</a></li></h2>
+</ul>
+<br>
+<center>
+<p1>Encounter delicious<br>
+international cuisines</p1><br>
+<br>
+
+<h2>
+<p2>Exquisite Dining
+  Experiences</p2><br>
+</h2>
+
+</center>
+<table>
+  <tr>
+     <td> <img src="cord2.jpg" width="300px" height="180px"></td>
+      <td><img src="cord3.jpg" width="300px" height="180px"></td>
+      <td><img src="cord10.jpg" width="300px" height="180px"></td>
+</tr>
+</table>
+
+     
+<br>
+<br>
+
+
+
+<form class="f1">
+  <fieldset>
+
+<center><p3>Our Food Section</p3></center><br>
+  <p4>Our Food Section brings the true taste of home to your table. From authentic Sri Lankan rice and curry to sizzling kottu and flavorful fried rice, every dish is prepared with fresh ingredients and traditional recipes. We offer a wide variety of starters, mains, and sides to satisfy every craving. Whether it’s a quick lunch or a family dinner, our food is made to bring people together with good taste and good memories.</p4>
+  </fieldset>
+</form>
+<br>
+  <br><br>
+
+
+</center></body>
+
+
+<body>
+
+<br>
+<br>
+
+
+<div class="slideshow-container">
+
+<div class="mySlides fade">
+  <div class="numbertext">1 / 10</div>
+  <img src="cord1.jpg">
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext">2 / 10</div>
+  <img src="corb2.jpg">
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext">3 / 10</div>
+  <img src="cord9.jpg">
+
+</div>
+
+
+
+<div class="mySlides fade">
+  <div class="numbertext">6 / 10</div>
+  <img src="corb1.jpg">
+</div>
+<div class="mySlides fade">
+  <div class="numbertext">7 / 10</div>
+  <img src="cord4.jpg">
+</div>
+<div class="mySlides fade">
+  <div class="numbertext">8 / 10</div>
+  <img src="cord8.jpg">
+</div>
+<div class="mySlides fade">
+  <div class="numbertext">9 / 10</div>
+  <img src="corb3.jpg">
+</div>
+<div class="mySlides fade">
+  <div class="numbertext">10/10</div>
+  <img src="cord7.jpg">
+</div>
+
+
+
+<a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+<a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+</div>
+<br>
+
+<div style="text-align:center">
+  <span class="dot" onclick="currentSlide(1)"></span> 
+  <span class="dot" onclick="currentSlide(2)"></span> 
+  <span class="dot" onclick="currentSlide(3)"></span>
+  <span class="dot" onclick="currentSlide(4)"></span>
+  <span class="dot" onclick="currentSlide(5)"></span>
+  <span class="dot" onclick="currentSlide(6)"></span>  
+  <span class="dot" onclick="currentSlide(7)"></span> 
+  <span class="dot" onclick="currentSlide(8)"></span> 
+  <span class="dot" onclick="currentSlide(9)"></span> 
+  <span class="dot" onclick="currentSlide(10)"></span> 
+</div>
+
+<script>
+let slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("dot");
+  if (n > slides.length) {slideIndex = 1}    
+  if (n < 1) {slideIndex = slides.length}
+
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";  
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active","");
+  }
+
+  slides[slideIndex-1].style.display = "block";  
+  dots[slideIndex-1].className += " active";
+}
+</script>
+</body>
+
+<body>
+  
+  <br><br>
+<form class="f1">
+  <fieldset>   
+<center><p3>Our Drinking Section</p3></center><br>
+<p4>Pair your meal with something special. Our Drinking Section offers handcrafted beverages for every moment. Enjoy barista-style coffees, chilled iced drinks, fresh juices, and classic mocktails. Whether you’re here to relax or catch up with friends, we’ve got the perfect drink to match the vibe.</p4>
+</fieldset>
+</form><br><br><br>
+
+  
+
+<table>
+  <tr>
+     <td> <img src="service2.jpg" width="300px" height="180px"></td>
+      <td><img src="service1.jpg" width="300px" height="180px"></td>
+      <td><img src="service3.jpg" width="300px" height="180px"></td>
+</tr>
+</table>
+
+  
+    <form class="f1">
+  <fieldset>
+<center><p3>Our Service</p3></center><br>
+<p4>We make dining with us simple and convenient. Choose to dine in and enjoy our comfortable seating, order takeaway for meals on the go, or get your favorite dishes delivered to your door. However you choose to enjoy us, our team is committed to fast service and a warm experience every time.
+</p4>
+</fieldset>
+</form><br><br><br>
+
+  <center>
+<table>
+  <tr>
+     <td> <img src="out1.jpg" width="300px" height="180px"></td>
+      <td><img src="out2.jpg" width="300px" height="180px"></td>
+      <td><img src="out3.jpg" width="300px" height="180px"></td>
+</tr>
+</table>
+</center>
+  <form class="f1">
+  <fieldset>
+<center><p3>Our Seating Area </p3></center><br>
+<p4>More than just a place to eat. Our Seating Area is built for every moment. Choose from stylish indoor seats, open-air garden tables, or our casual lounge corner. Whether it’s a quick bite, a family dinner, or a catch-up with friends, find your perfect spot and enjoy the vibe.
+</p4>
+</fieldset>
+</form>
+<br>
+<br>
+<br>
+<br>
+<br>
+</p>
+</body>
+
+
+
+</html>
+
+
+
